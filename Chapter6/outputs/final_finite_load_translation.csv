@@ -1,0 +1,6 @@
+offered_load,target_servers_TB,target_servers_FSF,target_extra_servers,cost_opt_servers_TB,cost_opt_servers_FSF,cost_opt_extra_servers
+100,104,103,1,107,107,0
+500,508,507,1,516,515,1
+1000,1012,1009,3,1022,1021,1
+5000,5025,5021,4,5049,5046,3
+10000,10035,10029,6,10069,10065,4
